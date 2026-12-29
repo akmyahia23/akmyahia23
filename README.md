@@ -25,7 +25,7 @@ Each repository includes the public data it was run on and the results. They are
 - Ph.D. student, Industrial Engineering, Lamar University (2026 – present)
 - Master of Engineering Management, Lamar University (2024)
 - B.Sc. in Civil Engineering, Bangladesh Institute of Technology, Dhaka (1998)
-- Operations and Process Engineer, Green Property Preservation Inc. (Nov 2025 – Aug 2026)
+- Operations and Process Engineer, Green Property Preservation Inc. (Dec 2025 – Aug 2026)
 - More than twenty years of practice as a civil and structural engineer, including structural safety assessment of existing industrial buildings
 
 ## Selected publications
